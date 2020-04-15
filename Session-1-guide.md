@@ -56,11 +56,11 @@ Examples:
 * Create a new vector which recycles `fibonacci` `n` times
 * Return the `n`th element
 
-Resources:
+## Resources:
 
 <details>
 
-## Helpful resources for R package development
+### Helpful resources for R package development
 
 * Hadley Wickam's guide to R package development: http://r-pkgs.had.co.nz/
 * Package structure: http://r-pkgs.had.co.nz/package.html
@@ -68,7 +68,7 @@ Resources:
 
 
 
-## Helpful Git basics resources (notes from Nic)
+### Helpful Git basics resources (notes from Nic)
 
 * Understanding git — https://hackernoon.com/understanding-git-fcffd87c15a3 —> This tutorial was recommended by Marie — it covers every you need to get started!
 * Pro Git — https://git-scm.com/book/en/v2 —> This is how I personally got started with Git — it covers repos, commits, branching, rebasing, workflows in good detail.
@@ -76,7 +76,7 @@ Resources:
 
 
 
-## Helpful Git workflow resources (notes from Nic)
+### Helpful Git workflow resources (notes from Nic)
 
 * A guide to GitHub flow: a lightweight workflow — https://guides.github.com/introduction/flow/ —> This covers a simple workflow for project management
 
