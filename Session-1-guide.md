@@ -44,6 +44,17 @@ documentation skeleton by going to "Code > Insert Roxygen Skeleton"
 8. Add & commit your changes with a descriptive message, in the imperative tense
 9. Push the commits on your branch to the remote (GitHub) - you will need to create the new branch
 
+What kind of function to add:
+
+1. Takes a numeric parameter
+2. Manipulation of the `fibonacci` vector, using the parameter
+3. Returns a numeric output
+
+Examples:
+
+* Raise the vector to the `n`th power
+* Create a new vector which recycles `fibonacci` `n` times
+* Return the `n`th element
 
 
 ## Helpful resources for R package development
