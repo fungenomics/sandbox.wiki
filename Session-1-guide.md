@@ -5,9 +5,9 @@
 * 9:05-9:10: Plan for the next few weeks (Selin)
 * 9:10-9:20: Git basics and repository organization / workflow (Nic)
 * 9:20-9:30: Sandbox package intro (Selin)
-	         * Structure
-	         * Functions
-	         * Function documentation
+  * Structure
+  * Functions
+  * Function documentation
 * 9:30-9:35: Task explanation (Selin)
 * 9:35-9:50: Task demo, or Git basics demo, (Nic)
 * Questions
