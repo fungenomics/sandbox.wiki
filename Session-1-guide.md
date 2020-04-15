@@ -56,6 +56,9 @@ Examples:
 * Create a new vector which recycles `fibonacci` `n` times
 * Return the `n`th element
 
+Resources:
+
+<details>
 
 ## Helpful resources for R package development
 
@@ -78,3 +81,4 @@ Examples:
 * A guide to GitHub flow: a lightweight workflow — https://guides.github.com/introduction/flow/ —> This covers a simple workflow for project management
 
 
+</details>
