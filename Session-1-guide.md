@@ -33,6 +33,9 @@ Outcomes:
 
 Steps:  
 
+0. Set up your local env for development
+  - Git and ssh keys
+  - `roxygen2` R package
 1. Create an issue on GitHub
 2. Clone the `sandbox` repository to your machine
 3. Switch to the `develop-private` branch
