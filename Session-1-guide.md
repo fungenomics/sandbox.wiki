@@ -41,8 +41,9 @@ Steps:
 3. Switch to the `develop-private` branch
 4. Create a new branch, corresponding to your issue
 5. Add your function in a new .R file in the `R/` directory
-6. In RStudio, with your cursor inside the function, add the
+6. If using roxygen2 / RStudio, with your cursor inside the function, add the
 documentation skeleton by going to "Code > Insert Roxygen Skeleton"
+  - Rebuild documentation by going to "Build > Document"
 7. Populate the "Title", `@param`, `@return`, and `@examples` fields
 8. Add & commit your changes with a descriptive message, in the imperative tense
 9. Push the commits on your branch to the remote (GitHub) - you will need to create the new branch
