@@ -34,17 +34,22 @@ Outcomes:
 Steps:  
 
 0. Set up your local env for development
-  - Git and ssh keys
-  - `roxygen2` R package
+    - Git and ssh keys
+    - `roxygen2` R package
 1. Create an issue on GitHub
 2. Clone the `sandbox` repository to your machine
 3. Switch to the `develop-private` branch
 4. Create a new branch, corresponding to your issue
 5. Add your function in a new .R file in the `R/` directory
-6. If using roxygen2 / RStudio, with your cursor inside the function, add the
+6. Document your function:
+    - If using roxygen2 in RStudio, with your cursor inside the function, add the
 documentation skeleton by going to "Code > Insert Roxygen Skeleton"
-  - Rebuild documentation by going to "Build > Document"
-7. Populate the "Title", `@param`, `@return`, and `@examples` fields
+    - Otherwise, type out the template
+    - Populate the "Title", `@param`, `@return`, and `@examples` fields
+7. Build documentation
+    - In RStudio: Rebuild documentation by going to "Build > Document"
+    - From the R command line: Rebuild documentation with `roxygen2::roxygenise()`
+    - _At this point, you should see an `.Rd` file created under `man` for your function_
 8. Add & commit your changes with a descriptive message, in the imperative tense
 9. Push the commits on your branch to the remote (GitHub) - you will need to create the new branch
 
