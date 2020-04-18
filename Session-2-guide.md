@@ -1,0 +1,73 @@
+# Code working group - Session 2
+
+## Agenda
+
+* 9-9:45 - wrap-up of Seurat workflow (Marie)  
+* 9:45-9:55 - break if needed; questions about Task 1  
+* 9:55-10:10 - merging, PRs, and demo (Nic)  
+* 10:10-10:20 - R CMD check and unit testing, and intro Task 2 (Selin)  
+* 10:20-10:30 - unit test & check demo (Selin)  
+
+## Links
+
+* Toy repository: https://github.com/fungenomics/sandbox 
+* Dropbox link: https://www.dropbox.com/sh/sg5g15hs33iswpe/AAD4QClrNyVDsu-vjOPkygdua?dl=0
+
+## Task
+
+In this task, we'll create a unit test for the function we created last week,
+and then merge all our changes into the codebase.
+
+Outcomes:  
+
+* Understand merging and PRs
+* Learn to write unit tests with `testthat`
+
+Steps:  
+
+0. Install the required R packages,
+    - Required: [`testthat`](https://testthat.r-lib.org/), and [`devtools`](https://devtools.r-lib.org/) if not using RStudio
+    - Optional: [`usethis`](https://usethis.r-lib.org/)
+1. Revisiting your function from last week, think of 1 edge case, and add a check & informative error message in the function, using `stop()`
+2. Write at least 2 unit tests for your function from last week:
+    - A test of a basic use case, to make sure the function works
+    - A test of your edge case, to make sure the informative error message is returned
+3. Run all tests and make sure they pass 🙂
+    - In RStudio, go to "Build > Test Package"
+    - In the R command line, do [`devtools::test()`](https://devtools.r-lib.org//reference/test.html)
+4. Check the package
+    - In RStudio, go to "Build > Check Package"
+    - In the R command line, do `devtools::check()` \*
+5. Add all relevant files, commit with an informative message, and push to your issue branch
+6. Merge your issue branch into `develop-private` 
+
+
+\* You can also check a package from the bash command line with `R CMD check`, but `devtools`
+adds some handy functionalities, described [here](http://r-pkgs.had.co.nz/check.html#check).
+
+## Resources
+
+<details>
+
+### Helpful resources for R package development
+
+* Hadley Wickam's guide to R package development: http://r-pkgs.had.co.nz/
+* Page on testing - a great overview! http://r-pkgs.had.co.nz/tests.html
+* Page on checking - http://r-pkgs.had.co.nz/check.html#check
+* Reference for the `testthat` package: https://testthat.r-lib.org/
+* Error messages with `stop()` and `warning()`: https://csgillespie.github.io/efficientR/programming.html#communicating-with-the-user
+
+### Helpful Git basics resources
+
+
+* Understanding git — https://hackernoon.com/understanding-git-fcffd87c15a3 —> This tutorial was recommended by Marie — it covers every you need to get started!
+* Pro Git — https://git-scm.com/book/en/v2 —> This is how I personally got started with Git — it covers repos, commits, branching, rebasing, workflows in good detail.
+* Knowledge is Power: Getting out of trouble by understanding Git — https://www.youtube.com/watch?v=sevc6668cQ0 —> This is a great video that goes well with Pro Git — you can watch this before, after, or while going through Pro Git.
+* A hacker’s guide to git — https://wildlyinaccurate.com/a-hackers-guide-to-git/ —> This covers more advanced topics like rebasing, cherry-picking, and remotes in greater detail — this will be especially useful for those handling integration of pull requests
+
+## Helpful Git workflow resources
+
+* A more sophisticated take on workflows — https://nvie.com/posts/a-successful-git-branching-model/ —> This is a slightly more advanced take on workflows for project management involving multiple branches — again, this will be most useful for those who will be integrating pull requests
+* Always squash and rebase your git commits — https://blog.carbonfive.com/2017/08/28/always-squash-and-rebase-your-git-commits/ —> This covers a more advanced version of merging which involves rebasing and squashing. Not everybody in the field agrees on this, but components of this may be useful to us.
+
+</details>
