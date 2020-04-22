@@ -45,7 +45,7 @@ Steps:
     - If using roxygen2 in RStudio, with your cursor inside the function, add the
 documentation skeleton by going to "Code > Insert Roxygen Skeleton"
     - Otherwise, type out the template
-    - Populate the "Title", `@param`, `@return`, and `@examples` fields (as a rule of thumb, `@return` should tell you what type of object is returned - character vector, list with named slots, etc - and the contents)
+    - Populate the "Title", `@param`, `@return`, and `@examples` fields (as a rule of thumb, `@param` and `@return` should tell you what type of object is received/returned - numeric, character vector, list with named slots, etc - and what it should/will contain)
 7. Build documentation
     - In RStudio: Rebuild documentation by going to "Build > Document"
     - From the R command line: Rebuild documentation with `roxygen2::roxygenise()`
