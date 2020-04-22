@@ -25,12 +25,14 @@ Outcomes:
 
 Steps:  
 
+NOTE: during the session, we'll be merging our changes from last session (on our issue branches) into `develop-private` so this guide assumes that was done (i.e. fetch, rebase, and merge).
+
 0. Install the required R packages,
     - Required: [`testthat`](https://testthat.r-lib.org/), and [`devtools`](https://devtools.r-lib.org/) if not using RStudio
     - Optional: [`usethis`](https://usethis.r-lib.org/)
 1. Get the latest changes to `sandbox`
     - Fetch changes
-    - Rebase to `develop-private`
+    - Make sure you're on your issue branch, and rebase to `develop-private`
 1. Revisiting your function from last session, think of 1 edge case, and add a check & informative error message in the function, using `stop()`
 2. Write at least 2 unit tests for your function from last session:
     - A test of a basic use case, to make sure the function works
@@ -46,7 +48,7 @@ Steps:
 5. Add all relevant modified files, commit with an informative message written in the imperative tense, and push to your issue branch
     - _At this point, your issue branch should now be at least 2 commits ahead of `develop-private`, one from last session, and one from this session_
 
-6. Merge your issue branch into `develop-private` 
+That's it! Next week, to incorporate these changes into the codebase using pull requests.
 
 \* You can also check a package from the bash command line with `R CMD check`, but `devtools`
 adds some handy functionalities, described [here](http://r-pkgs.had.co.nz/check.html#check).
