@@ -15,7 +15,7 @@
 
 ## Task
 
-In this task, we'll create a unit test for the function we created last week,
+In this task, we'll create a unit test for the function we created last session,
 and then merge all our changes into the codebase.
 
 Outcomes:  
@@ -28,7 +28,7 @@ Steps:
 0. Install the required R packages,
     - Required: [`testthat`](https://testthat.r-lib.org/), and [`devtools`](https://devtools.r-lib.org/) if not using RStudio
     - Optional: [`usethis`](https://usethis.r-lib.org/)
-1. Revisiting your function from last week, think of 1 edge case, and add a check & informative error message in the function, using `stop()`
+1. Revisiting your function from last session, think of 1 edge case, and add a check & informative error message in the function, using `stop()`
 2. Write at least 2 unit tests for your function from last session:
     - A test of a basic use case, to make sure the function works
     - A test of your edge case, to make sure the informative error message is returned
