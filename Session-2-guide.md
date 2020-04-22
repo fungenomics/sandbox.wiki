@@ -33,26 +33,26 @@ NOTE: during the session, we'll be merging our changes from last session (on our
 1. Get the latest changes to `sandbox`
     - Fetch changes
     - Make sure you're on your issue branch, and rebase to `develop-private`
-1. Revisiting your function from last session, think of 1 edge case, and add a check & informative error message in the function, using `stop()`
-2. Write at least 2 unit tests for your function from last session:
+2. Revisiting your function from last session, think of 1 edge case, and add a check & informative error message in the function, using `stop()`
+3. Write at least 2 unit tests for your function from last session:
     - A test of a basic use case, to make sure the function works
     - A test of your edge case, to make sure the informative error message is returned
 
 🛑 Now is a good time to manually check: is your documentation built & your function exported?
-* i.e. is there a corresponding file in the `man` folder, and when you do `library(sandbox)`, can you access your function
+* i.e. is there a corresponding file in the `man` folder, and when you do `library(sandbox)`, can you access your function?
 * if NOT, go back to [Step 5-6](https://github.com/fungenomics/sandbox/wiki/Session-1-guide) from last week
     * Make sure you have the `@export` tag in your function's documentation
     * Make sure you ran `roxygen2` to create the documentation page, and update the NAMESPACE
 
-3. Run all tests
+4. Run all tests
     - In RStudio, go to "Build > Test Package"
     - In the R command line, do [`devtools::test()`](https://devtools.r-lib.org//reference/test.html)
     - Make sure they pass 🙂 (Debug until they do...)
-4. Check the package
+5. Check the package
     - In RStudio, go to "Build > Check Package"
     - In the R command line, do `devtools::check()` \*
     - Make sure the package checks with 0 errors (warnings & notes are OK for now, but it's a good idea to make a note of what they are!) 👏🏽
-5. Add all relevant modified files, commit with an informative message written in the imperative tense, and push to your issue branch
+6. Add all relevant modified files, commit with an informative message written in the imperative tense, and push to your issue branch
     - _At this point, your issue branch should now be at least 2 commits ahead of `develop-private`, one from last session, and one from this session_
 
 That's it! Next week, to incorporate these changes into the codebase using pull requests.
