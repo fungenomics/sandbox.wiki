@@ -79,6 +79,7 @@ Examples:
 
 ### Helpful Git basics resources (notes from Nic)
 
+* Git cheat sheet: https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet
 * Understanding git — https://hackernoon.com/understanding-git-fcffd87c15a3 —> This tutorial was recommended by Marie — it covers every you need to get started!
 * Pro Git — https://git-scm.com/book/en/v2 —> This is how I personally got started with Git — it covers repos, commits, branching, rebasing, workflows in good detail.
 * Knowledge is Power: Getting out of trouble by understanding Git — https://www.youtube.com/watch?v=sevc6668cQ0 —> This is a great video that goes well with Pro Git — you can watch this before, after, or while going through Pro Git.
