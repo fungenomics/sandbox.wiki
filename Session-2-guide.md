@@ -29,12 +29,12 @@ NOTE: during the session, we'll be merging our changes from last session (on our
 
 0. Install the required R packages,
     - Required: [`testthat`](https://testthat.r-lib.org/), and [`devtools`](https://devtools.r-lib.org/) if not using RStudio
-    - Optional: [`usethis`](https://usethis.r-lib.org/)
 1. Get the latest changes to `sandbox`
     - Fetch changes
     - Make sure you're on your issue branch, and rebase to `develop-private`
 2. Revisiting your function from last session, think of 1 edge case, and add a check & informative error message in the function, using `stop()`
-3. Write at least 2 unit tests for your function from last session:
+3. Create a file to contain your testes, by making a new file in `tests/testthat`,
+and adding a Write at least 2 unit tests for your function from last session:
     - A test of a basic use case, to make sure the function works
     - A test of your edge case, to make sure the informative error message is returned
 
