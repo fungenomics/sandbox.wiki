@@ -12,6 +12,7 @@
 
 * Toy repository: https://github.com/fungenomics/sandbox 
 * Dropbox link: https://www.dropbox.com/sh/sg5g15hs33iswpe/AAD4QClrNyVDsu-vjOPkygdua?dl=0
+* Check out the branch network for the repository here: https://github.com/fungenomics/sandbox/network
 
 ## Task
 
