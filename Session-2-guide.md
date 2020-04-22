@@ -54,7 +54,7 @@ NOTE: during the session, we'll be merging our changes from last session (on our
     - In the R command line, do `devtools::check()` \*
     - Make sure the package checks with 0 errors (warnings & notes are OK for now, but it's a good idea to make a note of what they are!) 👏🏽
 6. Add all relevant modified files, commit with an informative message written in the imperative tense, and push to your issue branch
-    - _At this point, your issue branch should now be at least 2 commits ahead of `develop-private`, one from last session, and one from this session_
+    - _At this point, notice that your issue branch should now be at least 1 commit ahead of `develop-private`_
 
 That's it! Next week, to incorporate these changes into the codebase using pull requests.
 
