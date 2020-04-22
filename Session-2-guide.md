@@ -56,6 +56,7 @@ adds some handy functionalities, described [here](http://r-pkgs.had.co.nz/check.
 
 * Hadley Wickam's guide to R package development: http://r-pkgs.had.co.nz/
 * Page on testing - a great overview! http://r-pkgs.had.co.nz/tests.html
+* Karl Broman's primer on pacahttps://kbroman.org/pkg_primer/pages/docs.html
 * Page on checking - http://r-pkgs.had.co.nz/check.html#check
 * Reference for the `testthat` package: https://testthat.r-lib.org/
 * Error messages with `stop()` and `warning()`: https://csgillespie.github.io/efficientR/programming.html#communicating-with-the-user
