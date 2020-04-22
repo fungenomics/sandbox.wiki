@@ -33,6 +33,8 @@ Outcomes:
 
 Steps:  
 
+(The 🌟 marks steps that are great habits to use in your regular day-to-day coding)
+
 0. Set up your local env for development
     - Git and ssh keys
     - `roxygen2` R package
@@ -41,7 +43,7 @@ Steps:
 3. Switch to the `develop-private` branch
 4. Create a new branch, corresponding to your issue
 5. Add your function in a new .R file in the `R/` directory
-6. Document your function:
+6. Document your function: 🌟
     - If using roxygen2 in RStudio, with your cursor inside the function, add the
 documentation skeleton by going to "Code > Insert Roxygen Skeleton"
     - Otherwise, type out the template
