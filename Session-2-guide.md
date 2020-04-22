@@ -37,6 +37,13 @@ NOTE: during the session, we'll be merging our changes from last session (on our
 2. Write at least 2 unit tests for your function from last session:
     - A test of a basic use case, to make sure the function works
     - A test of your edge case, to make sure the informative error message is returned
+
+🛑 Now is a good time to manually check: is your documentation built & your function exported?
+* i.e. is there a corresponding file in the `man` folder, and when you do `library(sandbox)`, can you access your function
+* if NOT, go back to [Step 5-6](https://github.com/fungenomics/sandbox/wiki/Session-1-guide) from last week
+    * Make sure you have the `@export` tag in your function's documentation
+    * Make sure you ran `roxygen2` to create the documentation page, and update the NAMESPACE
+
 3. Run all tests
     - In RStudio, go to "Build > Test Package"
     - In the R command line, do [`devtools::test()`](https://devtools.r-lib.org//reference/test.html)
