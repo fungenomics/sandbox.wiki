@@ -29,7 +29,7 @@ Steps:
     - Required: [`testthat`](https://testthat.r-lib.org/), and [`devtools`](https://devtools.r-lib.org/) if not using RStudio
     - Optional: [`usethis`](https://usethis.r-lib.org/)
 1. Revisiting your function from last week, think of 1 edge case, and add a check & informative error message in the function, using `stop()`
-2. Write at least 2 unit tests for your function from last week:
+2. Write at least 2 unit tests for your function from last session:
     - A test of a basic use case, to make sure the function works
     - A test of your edge case, to make sure the informative error message is returned
 3. Run all tests and make sure they pass 🙂
@@ -38,9 +38,11 @@ Steps:
 4. Check the package
     - In RStudio, go to "Build > Check Package"
     - In the R command line, do `devtools::check()` \*
-5. Add all relevant files, commit with an informative message, and push to your issue branch
-6. Merge your issue branch into `develop-private` 
+    - Make sure the package checks with 0 errors (warnings & notes are OK for now, but it's a good idea to make a note of what they are!) 👏🏽
+5. Add all relevant modified files, commit with an informative message written in the imperative tense, and push to your issue branch
+    - _At this point, your issue branch should now be at least 2 commits ahead of `master-private`, one from last session, and one from this session
 
+6. Merge your issue branch into `develop-private` 
 
 \* You can also check a package from the bash command line with `R CMD check`, but `devtools`
 adds some handy functionalities, described [here](http://r-pkgs.had.co.nz/check.html#check).
