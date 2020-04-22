@@ -32,9 +32,10 @@ Steps:
 2. Write at least 2 unit tests for your function from last session:
     - A test of a basic use case, to make sure the function works
     - A test of your edge case, to make sure the informative error message is returned
-3. Run all tests and make sure they pass 🙂
+3. Run all tests
     - In RStudio, go to "Build > Test Package"
     - In the R command line, do [`devtools::test()`](https://devtools.r-lib.org//reference/test.html)
+    - Make sure they pass 🙂 (Debug until they do...)
 4. Check the package
     - In RStudio, go to "Build > Check Package"
     - In the R command line, do `devtools::check()` \*
