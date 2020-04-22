@@ -28,6 +28,9 @@ Steps:
 0. Install the required R packages,
     - Required: [`testthat`](https://testthat.r-lib.org/), and [`devtools`](https://devtools.r-lib.org/) if not using RStudio
     - Optional: [`usethis`](https://usethis.r-lib.org/)
+1. Get the latest changes to `sandbox`
+    - Fetch changes
+    - Rebase to `develop-private`
 1. Revisiting your function from last session, think of 1 edge case, and add a check & informative error message in the function, using `stop()`
 2. Write at least 2 unit tests for your function from last session:
     - A test of a basic use case, to make sure the function works
