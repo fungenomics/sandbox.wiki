@@ -41,7 +41,7 @@ Steps:
     - In the R command line, do `devtools::check()` \*
     - Make sure the package checks with 0 errors (warnings & notes are OK for now, but it's a good idea to make a note of what they are!) 👏🏽
 5. Add all relevant modified files, commit with an informative message written in the imperative tense, and push to your issue branch
-    - _At this point, your issue branch should now be at least 2 commits ahead of `master-private`, one from last session, and one from this session
+    - _At this point, your issue branch should now be at least 2 commits ahead of `master-private`, one from last session, and one from this session_
 
 6. Merge your issue branch into `develop-private` 
 
