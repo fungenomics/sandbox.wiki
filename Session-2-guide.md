@@ -28,7 +28,7 @@ Steps:
 
 (The 🌟 marks steps that are great habits to use in your regular day-to-day coding)
 
-0. Merge your changes from last week into the code base
+0. _[If you didn't do this step during the session...]_ Merge your changes from last week into the code base
     - Pull changes from the repository: `git pull`
     - Go to your branch: `git checkout issueXXX`
     - Rewind to incorporate the latest changes on the `develop-private` branch: `git rebase develop-private`
