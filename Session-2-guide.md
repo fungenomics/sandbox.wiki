@@ -36,31 +36,31 @@ NOTE: during the session, we'll be merging our changes from last session (on our
     - Rewind to incorporate the latest changes on the `develop-private` branch: `git rebase develop-private`
     - Force push your change of history: `git push -f origin issueXXX`
     - Merge your issue branch into the `develop-private` branch: `git checkout develop-private` and then `git merge --no-ff issueXXX`
-0. Install the required R packages,
+1. Install the required R packages,
     - Required: [`testthat`](https://testthat.r-lib.org/), and [`devtools`](https://devtools.r-lib.org/) if not using RStudio
-1. Get the latest changes to `sandbox`
+2. Get the latest changes to `sandbox`
     - Pull changes
     - Make sure you're on your issue branch, and rebase to `develop-private`
-2. Revisiting your function from last session, think of 1 edge case, and add a check & informative error message in the function, using `stop()` or `warning()` 🌟
-3. Create a file to contain your tests, by making a new file in `tests/testthat`. Write at least 2 unit tests for your function from last session, in separate `test_that` calls. Each test can have more than 1 expectation.
+3. Revisiting your function from last session, think of 1 edge case, and add a check & informative error message in the function, using `stop()` or `warning()` 🌟
+4. Create a file to contain your tests, by making a new file in `tests/testthat`. Write at least 2 unit tests for your function from last session, in separate `test_that` calls. Each test can have more than 1 expectation.
     - A test of a basic use case, to make sure the function works
     - A test of your edge case, to make sure the informative error message is returned
 
-4. 🛑 Now is a good time to manually check: is your documentation built & your function exported?
+5. 🛑 Now is a good time to manually check: is your documentation built & your function exported?
     * i.e. is there a corresponding file in the `man` folder, and when you do `library(sandbox)`, can you access your function?
     * if NOT, go back to [Step 5-6](https://github.com/fungenomics/sandbox/wiki/Session-1-guide) from last week
         * Make sure you have the `@export` tag in your function's documentation
         * Make sure you ran `roxygen2` to create the documentation page, and update the NAMESPACE
 
-5. Run all tests
+6. Run all tests
     - In RStudio, go to "Build > Test Package"
     - In the R command line, do [`devtools::test()`](https://devtools.r-lib.org//reference/test.html)
     - Make sure they pass 🙂 (Debug until they do...)
-6. Check the package
+7. Check the package
     - In RStudio, go to "Build > Check Package"
     - In the R command line, do `devtools::check()` \*
     - Make sure the package checks with 0 errors (warnings & notes are OK for now, but it's a good idea to make a note of what they are!) 👏🏽
-7. Add all relevant modified files, commit with an informative message written in the imperative tense, and push to your issue branch
+8. Add all relevant modified files, commit with an informative message written in the imperative tense, and push to your issue branch
     - _At this point, notice that your issue branch should now be at least 1 commit ahead of `develop-private`_
 
 That's it! Next week, we'll incorporate these latest changes into the codebase using pull requests.
