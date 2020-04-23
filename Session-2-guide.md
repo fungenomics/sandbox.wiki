@@ -21,7 +21,7 @@ and then merge all our changes into the codebase.
 
 Outcomes:  
 
-* Understand merging and PRs
+* Understand merging
 * Learn to write unit tests with `testthat`
 
 Steps:  
@@ -38,13 +38,11 @@ NOTE: during the session, we'll be merging our changes from last session (on our
     - Merge your issue branch into the `develop-private` branch: `git checkout develop-private` and then `git merge --no-ff issueXXX`
 1. Install the required R packages,
     - Required: [`testthat`](https://testthat.r-lib.org/), and [`devtools`](https://devtools.r-lib.org/) if not using RStudio
-2. Get the latest changes to `sandbox`
-    - Pull changes
-    - Make sure you're on your issue branch, and rebase to `develop-private`
+2. Get the latest changes to `sandbox` (pull)
 3. Revisiting your function from last session:
-   - Create a new issue, and repeat the branching steps from last week to go to that branch
+   - Create a new issue for this task, and repeat the branching steps from last week (from `develop-private`) to go to that new branch
    - Think of 1 edge case, and add a check & informative error message in the function, using `stop()` or `warning()` 🌟
-4. Create a file to contain your tests, by making a new file in `tests/testthat`. Write at least 2 unit tests for your function from last session, in separate `test_that` calls. Each test can have more than 1 expectation.
+4. Create a file to contain your tests, by making a new file in `tests/testthat` or using `usethis::use_test("XXX")`. Write at least 2 unit tests for your function from last session, in separate `test_that` calls. Each test can have more than 1 expectation, and you can explore the `expect_*()` functions [here](https://testthat.r-lib.org/reference/index.html).
     - A test of a basic use case, to make sure the function works
     - A test of your edge case, to make sure the informative error message is returned
 
@@ -58,12 +56,14 @@ NOTE: during the session, we'll be merging our changes from last session (on our
     - In RStudio, go to "Build > Test Package"
     - In the R command line, do [`devtools::test()`](https://devtools.r-lib.org//reference/test.html)
     - Make sure they pass 🙂 (Debug until they do...)
+
 7. Check the package
     - In RStudio, go to "Build > Check Package"
     - In the R command line, do `devtools::check()` \*
     - Make sure the package checks with 0 errors (warnings & notes are OK for now, but it's a good idea to make a note of what they are!) 👏🏽
-8. Add all relevant modified files, commit with an informative message written in the imperative tense, and push to your issue branch
-    - _At this point, notice that your issue branch should now be at least 1 commit ahead of `develop-private`_
+
+8. Add all relevant modified files, commit with an informative message written in the imperative tense, and push to your new issue branch
+    - _Don't merge yet! At this point, notice that your issue branch should now be at least 1 commit ahead of `develop-private`_
 
 That's it! Next week, we'll incorporate these latest changes into the codebase using pull requests.
 
