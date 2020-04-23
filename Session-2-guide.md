@@ -16,8 +16,7 @@
 
 ## Task
 
-In this task, we'll create a unit test for the function we created last session,
-and then merge all our changes into the codebase.
+In this task, we'll create a unit test for the function we created last session.
 
 Outcomes:  
 
@@ -28,7 +27,7 @@ Steps:
 
 (The 🌟 marks steps that are great habits to use in your regular day-to-day coding)
 
-0. _[If you didn't do this step during the session...]_ Merge your changes from last week into the code base
+0. _[If you didn't do this step during the session...]_ Merge your changes from last week into the codebase
     - Pull changes from the repository: `git pull`
     - Go to your branch: `git checkout issueXXX`
     - Rebase to incorporate the latest changes on the `develop-private` branch: `git rebase develop-private`
@@ -78,7 +77,6 @@ adds some handy functionalities, described [here](http://r-pkgs.had.co.nz/check.
 
 * Hadley Wickam's guide to R package development: http://r-pkgs.had.co.nz/
 * Page on testing - a great overview! http://r-pkgs.had.co.nz/tests.html
-* Karl Broman's primer on pacahttps://kbroman.org/pkg_primer/pages/docs.html
 * Page on checking - http://r-pkgs.had.co.nz/check.html#check
 * Reference for the `testthat` package: https://testthat.r-lib.org/
 * Error messages with `stop()` and `warning()`: https://csgillespie.github.io/efficientR/programming.html#communicating-with-the-user
