@@ -57,7 +57,7 @@ NOTE: during the session, we'll be merging our changes from last session (on our
 7. Add all relevant modified files, commit with an informative message written in the imperative tense, and push to your issue branch
     - _At this point, notice that your issue branch should now be at least 1 commit ahead of `develop-private`_
 
-That's it! Next week, to incorporate these changes into the codebase using pull requests.
+That's it! Next week, we'll incorporate these latest changes into the codebase using pull requests.
 
 \* You can also check a package from the bash command line with `R CMD check`, but `devtools`
 adds some handy functionalities, described [here](http://r-pkgs.had.co.nz/check.html#check).
