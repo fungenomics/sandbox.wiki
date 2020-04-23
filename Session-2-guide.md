@@ -31,7 +31,7 @@ Steps:
 0. _[If you didn't do this step during the session...]_ Merge your changes from last week into the code base
     - Pull changes from the repository: `git pull`
     - Go to your branch: `git checkout issueXXX`
-    - Rewind to incorporate the latest changes on the `develop-private` branch: `git rebase develop-private`
+    - Rebase to incorporate the latest changes on the `develop-private` branch: `git rebase develop-private`
     - Force push your change of history: `git push -f origin issueXXX`
     - Merge your issue branch into the `develop-private` branch: `git checkout develop-private` and then `git merge --no-ff issueXXX`
 1. Install some R packages,
