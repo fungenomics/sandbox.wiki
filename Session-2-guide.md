@@ -26,7 +26,7 @@ Outcomes:
 
 Steps:  
 
-NOTE: during the session, we'll be merging our changes from last session (on our issue branches) into `develop-private` so this guide assumes that was done (i.e. fetch, rebase, and merge).
+NOTE: during the session, we'll be merging our changes from last session (on our issue branches) into `develop-private` so this guide assumes that was done (i.e. pull, rebase, and merge with `--no-ff`).
 
 (The 🌟 marks steps that are great habits to use in your regular day-to-day coding)
 
