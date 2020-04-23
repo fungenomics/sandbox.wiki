@@ -30,6 +30,12 @@ NOTE: during the session, we'll be merging our changes from last session (on our
 
 (The 🌟 marks steps that are great habits to use in your regular day-to-day coding)
 
+0. Merge your changes from last week into the code base
+    - Pull changes from the repository: `git pull`
+    - Go to your branch: `git checkout issueXXX`
+    - Rewind to incorporate the latest changes on the `develop-private` branch: `git rebase develop-private`
+    - Force push your change of history: `git push -f origin issueXXX`
+    - Merge your issue branch into the `develop-private` branch: `git checkout develop-private` and then `git merge --no-ff issueXXX`
 0. Install the required R packages,
     - Required: [`testthat`](https://testthat.r-lib.org/), and [`devtools`](https://devtools.r-lib.org/) if not using RStudio
 1. Get the latest changes to `sandbox`
