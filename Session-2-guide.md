@@ -41,7 +41,9 @@ NOTE: during the session, we'll be merging our changes from last session (on our
 2. Get the latest changes to `sandbox`
     - Pull changes
     - Make sure you're on your issue branch, and rebase to `develop-private`
-3. Revisiting your function from last session, think of 1 edge case, and add a check & informative error message in the function, using `stop()` or `warning()` 🌟
+3. Revisiting your function from last session:
+   - Create a new issue, and repeat the branching steps from last week to go to that branch
+   - Think of 1 edge case, and add a check & informative error message in the function, using `stop()` or `warning()` 🌟
 4. Create a file to contain your tests, by making a new file in `tests/testthat`. Write at least 2 unit tests for your function from last session, in separate `test_that` calls. Each test can have more than 1 expectation.
     - A test of a basic use case, to make sure the function works
     - A test of your edge case, to make sure the informative error message is returned
