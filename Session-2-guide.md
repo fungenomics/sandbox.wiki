@@ -35,7 +35,7 @@ Steps:
     - Force push your change of history: `git push -f origin issueXXX`
     - Merge your issue branch into the `develop-private` branch: `git checkout develop-private` and then `git merge --no-ff issueXXX`
 1. Install some R packages,
-    - Required: [`testthat`](https://testthat.r-lib.org/]
+    - Required: [`testthat`](https://testthat.r-lib.org/)
     - If not using RStudio: [`devtools`](https://devtools.r-lib.org/) 
     - Optional: [`usethis`](https://usethis.r-lib.org/) which has some helpers for package development
 2. Get the latest changes to `sandbox` (pull)
