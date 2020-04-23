@@ -4,7 +4,7 @@
 
 * 9-9:45 - wrap-up of Seurat workflow (Marie)  
 * 9:45-9:55 - break if needed; questions about Task 1  
-* 9:55-10:10 - merging, PRs, and demo (Nic)  
+* 9:55-10:10 - fetch, rebase, merge, and demo (Nic)  
 * 10:10-10:20 - R CMD check and unit testing, and intro Task 2 (Selin)  
 * 10:20-10:30 - unit test & check demo (Selin)  
 
