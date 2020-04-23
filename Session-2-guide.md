@@ -34,8 +34,9 @@ Steps:
     - Rewind to incorporate the latest changes on the `develop-private` branch: `git rebase develop-private`
     - Force push your change of history: `git push -f origin issueXXX`
     - Merge your issue branch into the `develop-private` branch: `git checkout develop-private` and then `git merge --no-ff issueXXX`
-1. Install the required R packages,
-    - Required: [`testthat`](https://testthat.r-lib.org/), and [`devtools`](https://devtools.r-lib.org/) if not using RStudio
+1. Install some R packages,
+    - Required: [`testthat`](https://testthat.r-lib.org/]
+    - If not using RStudio: [`devtools`](https://devtools.r-lib.org/) 
     - Optional: [`usethis`](https://usethis.r-lib.org/) which has some helpers for package development
 2. Get the latest changes to `sandbox` (pull)
 3. Revisiting your function from last session:
