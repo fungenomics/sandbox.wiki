@@ -42,7 +42,7 @@ NOTE: during the session, we'll be merging our changes from last session (on our
 3. Revisiting your function from last session:
    - Create a new issue for this task, and repeat the branching steps from last week (from `develop-private`) to go to that new branch
    - Think of 1 edge case, and add a check & informative error message in the function, using `stop()` or `warning()` 🌟
-4. Create a file to contain your tests, by making a new file in `tests/testthat` or using `usethis::use_test("XXX")`. Write at least 2 unit tests for your function from last session, in separate `test_that` calls. Each test can have more than 1 expectation, and you can explore the `expect_*()` functions [here](https://testthat.r-lib.org/reference/index.html).
+4. Create a file to contain your tests, by making a new file in `tests/testthat` or using `usethis::use_test("XXX")`. Write at least 2 unit tests for your function from last session, in separate `test_that` calls. Each test can have more than 1 expectation, and you can explore the `expect_*()` functions [here](https://testthat.r-lib.org/reference/index.html#section-expectations).
     - A test of a basic use case, to make sure the function works
     - A test of your edge case, to make sure the informative error message is returned
 
