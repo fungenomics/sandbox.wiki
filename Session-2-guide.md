@@ -4,7 +4,7 @@
 
 * 9-9:45 - wrap-up of Seurat workflow (Marie)  
 * 9:45-9:55 - break if needed; questions about Task 1  
-* 9:55-10:10 - fetch, rebase, merge, and demo (Nic)  
+* 9:55-10:10 - pull, rebase, merge, and demo (Nic)  
 * 10:10-10:20 - R CMD check and unit testing, and intro Task 2 (Selin)  
 * 10:20-10:30 - unit test & check demo (Selin)  
 
@@ -33,7 +33,7 @@ NOTE: during the session, we'll be merging our changes from last session (on our
 0. Install the required R packages,
     - Required: [`testthat`](https://testthat.r-lib.org/), and [`devtools`](https://devtools.r-lib.org/) if not using RStudio
 1. Get the latest changes to `sandbox`
-    - Fetch changes
+    - Pull changes
     - Make sure you're on your issue branch, and rebase to `develop-private`
 2. Revisiting your function from last session, think of 1 edge case, and add a check & informative error message in the function, using `stop()` or `warning()` 🌟
 3. Create a file to contain your tests, by making a new file in `tests/testthat`. Write at least 2 unit tests for your function from last session, in separate `test_that` calls. Each test can have more than 1 expectation.
