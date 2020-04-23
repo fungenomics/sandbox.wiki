@@ -38,6 +38,7 @@ NOTE: during the session, we'll be merging our changes from last session (on our
     - Merge your issue branch into the `develop-private` branch: `git checkout develop-private` and then `git merge --no-ff issueXXX`
 1. Install the required R packages,
     - Required: [`testthat`](https://testthat.r-lib.org/), and [`devtools`](https://devtools.r-lib.org/) if not using RStudio
+    - Optional: [`usethis`](https://usethis.r-lib.org/) which has some helpers for package development
 2. Get the latest changes to `sandbox` (pull)
 3. Revisiting your function from last session:
    - Create a new issue for this task, and repeat the branching steps from last week (from `develop-private`) to go to that new branch
