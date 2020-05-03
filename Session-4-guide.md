@@ -1,3 +1,9 @@
+# Code working group - Session 3
+
+## Agenda
+
+## Task
+
 In this task, we'll run through the whole contribution workflow again, but this time,
 we'll be each adding a function that has an external dependency. The idea is to practice the whole branch-change-commit-rebase workflow, except this time instead of merging, we'll open a PR from our issue branch to `develop-private`,
 and ensure our code passes status checks before integrating it.
