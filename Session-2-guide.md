@@ -37,11 +37,10 @@ Steps:
     - Required: [`testthat`](https://testthat.r-lib.org/)
     - If not using RStudio: [`devtools`](https://devtools.r-lib.org/) 
     - Optional: [`usethis`](https://usethis.r-lib.org/) which has some helpers for package development
-2. Get the latest changes to `sandbox`
+2. Get the latest changes to `sandbox` and incorporate into your issue branch. _✨ We're doing this again, because there may have been some additional changes to the code base, since you did Step 0._
     - From the `develop-private` branch, run `git pull`
-3. Revisiting your function from last session:
-   - Create a new issue for this task, and repeat the branching steps from last week (from `develop-private`) to go to that new branch
-   - Think of 1 edge case, and add a check & informative error message in the function, using `stop()` or `warning()` 🌟
+    - From your issue branch (`git checkout issue/XXX`), rebase to `develop-private`: `git rebase develop-private` 
+3. Revisiting your function from last session: think of 1 edge case, and add a check & informative error message in the function, using `stop()` or `warning()` 🌟
 4. Create a file to contain your tests, by making a new file in `tests/testthat` or using `usethis::use_test("XXX")`. Write at least 2 unit tests for your function from last session, in separate `test_that` calls. Each test can have more than 1 expectation, and you can explore the `expect_*()` functions [here](https://testthat.r-lib.org/reference/index.html#section-expectations).
     - A test of a basic use case, to make sure the function works
     - A test of your edge case, to make sure the informative error message is returned
@@ -58,8 +57,10 @@ Steps:
     - Make sure they pass 🙂 (Debug until they do...)
 
 7. Check the package
-    - In RStudio, go to "Build > Check Package"
-    - In the R command line, do `devtools::check()` \*
+    - In RStudio
+        - First go to "Build > Configure build tools" and add `--no-manual` to the "Check package" field
+        - Then go to "Build > Check Package"
+    - In the R command line, do `devtools::check(manual = FALSE)` \*
     - Make sure the package checks with 0 errors (warnings & notes are OK for now, but it's a good idea to make a note of what they are!) 👏🏽
 
 8. Add all relevant modified files, commit with an informative message written in the imperative tense, and push to your new issue branch
