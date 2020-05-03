@@ -37,7 +37,8 @@ Steps:
     - Required: [`testthat`](https://testthat.r-lib.org/)
     - If not using RStudio: [`devtools`](https://devtools.r-lib.org/) 
     - Optional: [`usethis`](https://usethis.r-lib.org/) which has some helpers for package development
-2. Get the latest changes to `sandbox` (pull)
+2. Get the latest changes to `sandbox`
+    - From the `develop-private` branch, run `git pull`
 3. Revisiting your function from last session:
    - Create a new issue for this task, and repeat the branching steps from last week (from `develop-private`) to go to that new branch
    - Think of 1 edge case, and add a check & informative error message in the function, using `stop()` or `warning()` 🌟
