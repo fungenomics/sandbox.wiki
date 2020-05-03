@@ -7,8 +7,8 @@
 * 10 min: intro to continuous integration, look around examples at the package cytobox
 * Flip the switch and turn on Travis builds!
 * 5 min: intro PRs, PRs vs merge
-* 5 min: demo pull request for one issue branch onto `develop-private`, and follow the status check
 * 5 min: introduce the next task
+* 5 min: demo pull request for one issue branch onto `develop-private`, and follow the status check
 
 ## Task:
 
@@ -20,6 +20,10 @@
 to exist on the branch for Travis to run status checks on it._
 
 2. Push the change of history to GitHub: `git push -f origin issueXXX`
-3. Now you'll want to watch for the Travis check and confirm you get a green checkmark, indicating that the build on your branch passes without errors or warnings
-
+3. Now you'll want to watch the Travis status check
+    * If the build passes, with a green checkmark, then there were no errors or warnings, and you can go to the next step
+    * If the build fails: look through the build report, and fix the issues on your issue branch
+         * From your branch, you'll need to modify the appropriate files, add, commit, and push to trigger a new build
+         * Repeat this until the build passes, let us know if you need help debugging!
+4. Congrats, your build passed! Open a pull request to merge `issue/XXX` into `develop-private`
 
