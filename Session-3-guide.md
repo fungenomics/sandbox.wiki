@@ -21,8 +21,8 @@ to exist on the branch for Travis to run status checks on it._
 
 2. Push the change of history to GitHub: `git push -f origin issueXXX`
 3. Now you'll want to watch the Travis status check
-    * If the build passes, with a green checkmark, then there were no errors or warnings, and you can go to the next step
-    * If the build fails: look through the build report, and fix the issues on your issue branch
+    * ✅ If the build passes, with a green checkmark, then there were no errors or warnings, and you can go to the next step
+    * ❌ If the build fails: look through the build report, and fix the issues on your issue branch
          * From your branch, you'll need to modify the appropriate files, add, commit, and push to trigger a new build
          * Repeat this until the build passes, let us know if you need help debugging!
 4. Congrats, your build passed! Open a pull request to merge `issue/XXX` into `develop-private`.
