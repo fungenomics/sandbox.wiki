@@ -28,7 +28,7 @@ Steps:
 (The 🌟 marks steps that are great habits to use in your regular day-to-day coding)
 
 0. _[If you didn't do this step during the session...]_ Merge your changes from last week into the codebase
-    - Pull changes from the repository: `git pull`
+    - From the `develop-private` branch, pull changes from the repository: `git pull`
     - Go to your branch: `git checkout issueXXX`
     - Rebase to incorporate the latest changes on the `develop-private` branch: `git rebase develop-private`
     - Force push your change of history: `git push -f origin issueXXX`
