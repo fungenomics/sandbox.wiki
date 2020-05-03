@@ -25,5 +25,5 @@ to exist on the branch for Travis to run status checks on it._
     * If the build fails: look through the build report, and fix the issues on your issue branch
          * From your branch, you'll need to modify the appropriate files, add, commit, and push to trigger a new build
          * Repeat this until the build passes, let us know if you need help debugging!
-4. Congrats, your build passed! Open a pull request to merge `issue/XXX` into `develop-private`
+4. Congrats, your build passed! Open a pull request to merge `issue/XXX` into `develop-private`.
 
