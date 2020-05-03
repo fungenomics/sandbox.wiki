@@ -12,6 +12,9 @@
 
 ## Task:
 
+The goal of this task is to start incorporating continuous integration and Pull Requests into our workflow,
+and try out the cycle of adding code, building, and debugging.
+
 1. Get the latest changes on the `develop-private` branch:
     * Go to the branch, `git checkout develop-private` and run `git pull`
     * Go back on your issue branch, `git checkout issue/XXX` and rebase: `git rebase develop-private`
