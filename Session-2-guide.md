@@ -63,7 +63,7 @@ Steps:
     - In the R command line, do `devtools::check(manual = FALSE)` \*
     - Make sure the package checks with 0 errors (warnings & notes are OK for now, but it's a good idea to make a note of what they are!) 👏🏽
 
-8. Add all relevant modified files, commit with an informative message written in the imperative tense, and push to your new issue branch
+8. Add all relevant modified files, commit with an informative message written in the imperative tense, and push to your issue branch
     - _Don't merge yet! At this point, notice that your issue branch should now be at least 1 commit ahead of `develop-private`_
 
 That's it! Next week, we'll incorporate these latest changes into the codebase using pull requests.
