@@ -37,6 +37,7 @@ Steps:
     - Required: [`testthat`](https://testthat.r-lib.org/)
     - If not using RStudio: [`devtools`](https://devtools.r-lib.org/) 
     - Optional: [`usethis`](https://usethis.r-lib.org/) which has some helpers for package development
+
 2. Get the latest changes to `sandbox` and incorporate into your issue branch. _✨ We're doing this again, because there may have been some additional changes to the code base, since you did Step 0._
     - From the `develop-private` branch, run `git pull`
     - From your issue branch (`git checkout issue/XXX`), rebase to `develop-private`: `git rebase develop-private` 
