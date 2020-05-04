@@ -105,5 +105,5 @@ adds some handy functionalities, described [here](http://r-pkgs.had.co.nz/check.
 * Checkout back to issue branch and `git reset --hard [sha]`
 * Push: `git push -f origin issue/XXX`
 
-### Problem: many commits we want to squas
+### Problem: many commits we want to squash into one
 * With HEAD at the most recent commit, you can squash the last n commits by doing `git rebase -i HEAD~n`, and change `pick` to `squash` on all the lines from 2nd onwards, or `f` to get rid of the commit message
