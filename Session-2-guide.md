@@ -112,3 +112,8 @@ adds some handy functionalities, described [here](http://r-pkgs.had.co.nz/check.
 * From that branch, do `git commit -a`, which will fire up the text editor
 * Change the commits and save
 * Force push: `git push -f origin issue/XXX`
+
+### Problem: we want to pull changes on `develop-private`, but our local branch has diverged
+_🛑 Only use this if you want to discard your local changes!_
+* Checkout to `develop-private`
+* Reset, so that we're current with the origin branch: `git reset --hard origin develop-private`
