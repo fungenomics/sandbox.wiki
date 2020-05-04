@@ -114,6 +114,6 @@ adds some handy functionalities, described [here](http://r-pkgs.had.co.nz/check.
 * Force push: `git push -f origin issue/XXX`
 
 ### Problem: we want to pull changes on `develop-private`, but our local branch has diverged
-_🛑 Only use this if you want to discard your local changes!_
+🛑_ Only use this if you want to discard your local changes on `develop-private`!_
 * Checkout to `develop-private`
 * Reset, so that we're current with the origin branch: `git reset --hard origin develop-private`
