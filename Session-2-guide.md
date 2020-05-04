@@ -111,7 +111,7 @@ adds some handy functionalities, described [here](http://r-pkgs.had.co.nz/check.
 ### Problem: we want to change the message of the most recent commit
 * From that branch, do `git commit -a`, which will fire up the text editor
 * Change the commits and save
-* Force push: `git push -f origin issue/XXX`
+* Force push because we changed the history: `git push -f origin issue/XXX`
 
 ### Problem: we want to pull changes on `develop-private`, but our local branch has diverged
 🛑 _Only use this if you want to discard your local changes on `develop-private`!_
