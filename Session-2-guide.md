@@ -32,7 +32,7 @@ Steps:
     - Go to your branch: `git checkout issueXXX`
     - Rebase to incorporate the latest changes on the `develop-private` branch: `git rebase develop-private`
     - Force push your change of history: `git push -f origin issueXXX`
-    - Merge your issue branch into the `develop-private` branch: `git checkout develop-private` and then `git merge --no-ff issueXXX`
+    - Merge your issue branch into the `develop-private` branch: `git checkout develop-private` and then `git merge --no-ff issueXXX`, giving the merge commit a message along the lines of "This closes issue #XXX"
 1. Install some R packages,
     - Required: [`testthat`](https://testthat.r-lib.org/)
     - If not using RStudio: [`devtools`](https://devtools.r-lib.org/) 
