@@ -107,3 +107,8 @@ adds some handy functionalities, described [here](http://r-pkgs.had.co.nz/check.
 
 ### Problem: many commits we want to squash into one
 * With HEAD at the most recent commit, you can squash the last n commits by doing `git rebase -i HEAD~n`, and change `pick` to `squash` on all the lines from 2nd onwards, or `f` to get rid of the commit message
+
+### Problem: we want to change the message of the most recent commit
+* From that branch, do `git commit -a`, which will fire up the text editor
+* Change the commits and save
+* Force push: `git push -f origin issue/XXX`
