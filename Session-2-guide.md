@@ -33,15 +33,24 @@ Steps:
     - Rebase to incorporate the latest changes on the `develop-private` branch: `git rebase develop-private`
     - Force push your change of history: `git push -f origin issueXXX`
     - Merge your issue branch into the `develop-private` branch: `git checkout develop-private` and then `git merge --no-ff issueXXX`. In the merge commit, leave the "Merge branch...." message intact, skip a line, and then add a message along the lines of "This closes issue #XXX"
+
 1. Install some R packages,
     - Required: [`testthat`](https://testthat.r-lib.org/)
     - If not using RStudio: [`devtools`](https://devtools.r-lib.org/) 
     - Optional: [`usethis`](https://usethis.r-lib.org/) which has some helpers for package development
 
-2. Get the latest changes to `sandbox` and incorporate into your issue branch. _✨ We're doing this again, because there may have been some additional changes to the code base, since you did Step 0._
+2. Get the latest changes to `sandbox`.
     - From the `develop-private` branch, run `git pull`
-    - TODO: add instructions for creating a new issue, branching, etc!
-3. Revisiting your function from last session: think of 1 edge case, and add a check & informative error message in the function, using `stop()` or `warning()` 🌟
+    - We'll now go through the process of opening an issue, creating a branch, etc:
+         - Open a new issue on github
+         - Be sure that you're on the `develop-private` branch: `git checkout develop-private`
+         - Create a new branch: `git checkout -b issue/YYY`
+
+3. Revisiting your function from last session: think of 1 edge case, and add a check & informative error message in the function, using `stop()` or `warning()` 🌟 To try out your function on the R command line, you can use the [following workflow](http://r-pkgs.had.co.nz/r.html#r-workflow) to load the code in the package.
+    - In RStudio: Edit files ---> go to "Build > Load all" to load your functions ---> try out your code ---> rinse and repeat
+    - On the R commandline, you can use [`devtools::load_all()`](https://devtools.r-lib.org/reference/load_all.html)
+  
+
 4. Create a file to contain your tests, by making a new file in `tests/testthat` or using `usethis::use_test("XXX")`. Write at least 2 unit tests for your function from last session, in separate `test_that` calls. Each test can have more than 1 expectation, and you can explore the `expect_*()` functions [here](https://testthat.r-lib.org/reference/index.html#section-expectations).
     - A test of a basic use case, to make sure the function works
     - A test of your edge case, to make sure the informative error message is returned
@@ -64,8 +73,10 @@ Steps:
     - In the R command line, do `devtools::check(manual = FALSE)` \*
     - Make sure the package checks with 0 errors (warnings & notes are OK for now, but it's a good idea to make a note of what they are!) 👏🏽
 
-8. Add all relevant modified files, commit with an informative message written in the imperative tense, and push to your issue branch
-    - _Don't merge yet! At this point, notice that your issue branch should now be at least 1 commit ahead of `develop-private`_
+8. Add all relevant modified files, and commit with an informative message written in the imperative tense
+9. Push your commit on your new branches to the remote: `git push -u origin issue/YYY` (In this command, we're setting up a branch issue/YYY to track this one, with the `-u` flat.
+
+🛑 _Don't merge yet! At this point, notice that your issue branch should now be at least 1 commit ahead of `develop-private`_
 
 That's it! Next week, we'll incorporate these latest changes into the codebase using pull requests.
 
@@ -78,6 +89,7 @@ adds some handy functionalities, described [here](http://r-pkgs.had.co.nz/check.
 
 ### Helpful resources for R package development
 
+* Package development cheatsheet: https://rawgit.com/rstudio/cheatsheets/master/package-development.pdf
 * Hadley Wickam's guide to R package development: http://r-pkgs.had.co.nz/
 * Page on testing - a great overview! http://r-pkgs.had.co.nz/tests.html
 * Page on checking - http://r-pkgs.had.co.nz/check.html#check
