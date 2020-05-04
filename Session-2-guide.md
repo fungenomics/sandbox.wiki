@@ -97,3 +97,13 @@ adds some handy functionalities, described [here](http://r-pkgs.had.co.nz/check.
 * Always squash and rebase your git commits — https://blog.carbonfive.com/2017/08/28/always-squash-and-rebase-your-git-commits/ —> This covers a more advanced version of merging which involves rebasing and squashing. Not everybody in the field agrees on this, but components of this may be useful to us.
 
 </details>
+
+## Troubleshooting
+
+### Problem: We have a branch with a bunch of commits, but we only want to keep the last one
+* From issue branch, save a commit by creating a new branch to point to that commit: `git checkout -b issue/XXX-save`
+* Checkout back to issue branch and `git reset --hard [sha]`
+* Push: `git push -f origin issue/XXX`
+
+### Problem: many commits we want to squas
+* With HEAD at the most recent commit, you can squash the last n commits by doing `git rebase -i HEAD~n`, and change `pick` to `squash` on all the lines from 2nd onwards, or `f` to get rid of the commit message
