@@ -73,7 +73,8 @@ Steps:
     - In the R command line, do `devtools::check(manual = FALSE)` \*
     - Make sure the package checks with 0 errors (warnings & notes are OK for now, but it's a good idea to make a note of what they are!) 👏🏽
 
-8. Add all relevant modified files, and commit with an informative message written in the imperative tense
+8. Run `git status` to see what you modified, add all relevant modified files, and commit with an informative message written in the imperative tense, explaining what this commit adds (e.g. `Add test for function fibonacci_log()`).
+
 9. Push your commit on your new branches to the remote: `git push -u origin issue/YYY` (In this command, we're setting up a branch issue/YYY to track this one, with the `-u` flat.
 
 🛑 _Don't merge yet! At this point, notice that your issue branch should now be at least 1 commit ahead of `develop-private`_
