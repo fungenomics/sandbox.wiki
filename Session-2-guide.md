@@ -75,9 +75,9 @@ Steps:
 
 8. Run `git status` to see what you modified, add all relevant modified files, and commit with an informative message written in the imperative tense, explaining what this commit adds (e.g. `Add test for function fibonacci_log()`).
 
-9. Push your commit on your new branches to the remote: `git push -u origin issue/YYY` (In this command, we're setting up a branch issue/YYY to track this one, with the `-u` flat.
+9. Push your commit on your new branch to the remote: `git push -u origin issue/YYY` (In this command, we're setting up a remote branch issue/YYY to track this one, with the `-u` flat.)
 
-🛑 _Don't merge yet! At this point, notice that your issue branch should now be at least 1 commit ahead of `develop-private`_
+🛑 _Do not merge yet! At this point, notice that your issue branch should now be at least 1 commit ahead of `develop-private`_
 
 That's it! Next week, we'll incorporate these latest changes into the codebase using pull requests.
 
