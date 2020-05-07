@@ -33,5 +33,5 @@ to exist on the branch for Travis to run status checks on it._
              * The error will typically have occurred at the `R CMD check` step, so in the Travis build logs, the place to look is in the section "Checking package"
              * This section will output `NOTE`s, `WARNING`s, and `ERROR`s, but only the latter two will cause a build to fail, so be sure to look for those messages to find the bug
    
-4. Congrats, your build passed! Open a pull request to merge `issue/XXX` into `develop-private`.
+4. Congrats, your build passed! Open a pull request to merge `issue/XXX` into **`develop-private`** (NOT `master-private`).
 
