@@ -28,7 +28,7 @@ to exist on the branch for Travis to run status checks on it._
 3. Now you'll want to watch the Travis status check on your branch
     * ✅ If the build passes, with a green checkmark, then there were no errors or warnings, and you can go to the next step
     * ❌ If the build fails: look through the build report, and fix the issues on your issue branch
-         * From your branch, you'll need to modify the appropriate files, add, commit, and push to trigger a new build
+         * From your branch, you'll need to inspect the Travis build log to find the issue, modify the appropriate files to fix it, add, commit, and push to trigger a new build
          * Repeat this until the build passes, let us know if you need help debugging! Here are a couple debugging tips:
              * The error will typically have occurred at the `R CMD check` step, so in the Travis build logs, the place to look is in the section "Checking package"
              * This section will output `NOTE`s, `WARNING`s, and `ERROR`s, but only the latter two will cause a build to fail, so be sure to look for those messages to find the bug
