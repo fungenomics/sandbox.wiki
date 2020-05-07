@@ -51,7 +51,7 @@ Steps:
     - On the R commandline, you can use [`devtools::load_all()`](https://devtools.r-lib.org/reference/load_all.html)
   
 
-4. Create a file to contain your tests, by making a new file in `tests/testthat` or using `usethis::use_test("XXX")`. Write at least 2 unit tests for your function from last session, in separate `test_that` calls. Each test can have more than 1 expectation, and you can explore the `expect_*()` functions [here](https://testthat.r-lib.org/reference/index.html#section-expectations).
+4. Create a file to contain your tests, by making a new file in `tests/testthat` or using `usethis::use_test("XXX")`. Write at least 2 unit tests for your function from last session, in separate `test_that` calls. Each test can have more than 1 expectation, and you can explore the `expect_*()` functions [here](https://testthat.r-lib.org/reference/index.html#section-expectations). Here is a great tutorial on testing: http://r-pkgs.had.co.nz/tests.html
     - A test of a basic use case, to make sure the function works
     - A test of your edge case, to make sure the informative error message is returned
 
