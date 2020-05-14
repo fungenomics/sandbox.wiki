@@ -34,7 +34,7 @@ external package available on CRAN. You will need to:
     * Document the function
     * Create some unit tests for the function
     * Optional: this time, you may want to explore using the two functions `usethis::use_r("myfunction")` and `usethis::use_test("myfunction")` to create the file templates for you!
-4. When you've finished, commit & push your changes, and once Travis status checks pass, open a pull request from your issue branch onto the **`develop-private` branch**
+4. When you've finished, commit & push your changes, and once Travis status checks pass, open a pull request from your issue branch onto the **`develop-private` branch**. In the PR message, add "This closes #XXX" to reference your issue
 5. If anybody has made changes to the `develop-private` branch in between your commits to _your_ branch, don't forget to rebase regularly onto develop private:
     * Get the latest changes on the `develop-private` branch: `git checkout develop-private` then `git pull`
     * Go back to your issue branch, `git checkout issue/XXX`
