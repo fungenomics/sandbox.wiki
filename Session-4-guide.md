@@ -4,6 +4,8 @@
 
 * 30 min: discussion, debugging, tour various build issues
 * 10 min: Intro to Dependencies, DESCRIPTION, NAMESPACE, and examples
+    * Local imports: https://github.com/fungenomics/cytobox/blob/master/R/summarise.R#L30
+    * Global imports: 
 * 5 min: Review the whole workflow, and merge to `master-private` to close issues
 * 10 min: Demo of adding a dependency
 
@@ -35,4 +37,11 @@ external package available on CRAN. You will need to:
 * ...follow the steps from Session 2 to create a test for it
 * ...follow the steps from Session 3 to push your changes, and run through the debugging cycle until the Travis status checks pass
 
+# Resources
 
+<details>
+
+* Great book on Git/GitHub specifically for R users! https://happygitwithr.com/git-intro.html
+* Evolved version of the R packages book, with great examples and explanations: https://r-pkgs.org/
+
+</details>
