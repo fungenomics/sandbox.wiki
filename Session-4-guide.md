@@ -25,7 +25,7 @@ the codebase (`master-private`), and the issue closed. If not, you can easily st
 3. Add your contribution for today's task, by creating a new function which uses a function from an
 external package available on CRAN. You will need to:
     * Add the package as a dependency in DESCRIPTION
-    * Import the _desired function_ with an `@import` statement in _your function_
+    * Import the _desired function_ with an `@importFrom pkg function` statement in _your function_'s documentation
     * Document the function
     * Create some unit tests for the function
     * Optional: this time, you may want to explore using the two functions `usethis::use_r("myfunction")` and `usethis::use_test("myfunction")` to create the file templates for you!
