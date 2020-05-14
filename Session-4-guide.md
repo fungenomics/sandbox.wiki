@@ -40,6 +40,8 @@ external package available on CRAN. You will need to:
 * ...follow the steps from Session 2 to create a test for it
 * ...follow the steps from Session 3 to push your changes, and run through the debugging cycle until the Travis status checks pass
 
+***
+
 # Resources
 
 <details>
@@ -48,4 +50,3 @@ external package available on CRAN. You will need to:
 * Evolved version of the R packages book, with great examples and explanations: https://r-pkgs.org/
 
 </details>
-***
