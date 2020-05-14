@@ -18,6 +18,8 @@ and ensure our code passes status checks & reviews before integrating it.
 * In terms of choosing what to add, I suggest to start with a very small package where you need just a single function, so for now please avoid: `dplyr`, `tidyverse`, `tidyr`, `purrr`, `ggplot2`, `magrittr`. Instead, some suggestions: something from `prcomp`, `stats`, `glue`, `hclust`, `utils`, etc...
 * The package now contains a new dataset, called `fibonacci_mat`, which is a matrix that you could use to perform some computation
 
+## Steps
+
 _At this point, we'll generally assume everyone has created a function with tests, and that it is now merged into
 the codebase (`master-private`), and the issue closed. If not, you can easily start this task independently from the previous issue!_
 
