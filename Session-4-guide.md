@@ -15,7 +15,7 @@
 we'll be each adding a function that has an external dependency. The idea is to practice the whole branch-change-commit-rebase workflow.
 * Again, we'll then open a PR from our issue branch to `develop-private`,
 and ensure our code passes status checks & reviews before integrating it.
-* In terms of choosing what to add, I suggest to start with a very small package where you need just a single function, so for now please avoid: `dplyr`, `tidyverse`, `tidyr`, `purrr`, `ggplot2`, `magrittr`. Instead, some suggestions: something from `prcomp`, `stats`, `glue`, `hclust`, etc...
+* In terms of choosing what to add, I suggest to start with a very small package where you need just a single function, so for now please avoid: `dplyr`, `tidyverse`, `tidyr`, `purrr`, `ggplot2`, `magrittr`. Instead, some suggestions: something from `prcomp`, `stats`, `glue`, `hclust`, `utils`, etc...
 * The package now contains a new dataset, called `fibonacci_mat`, which is a matrix that you could use to perform some computation
 
 _At this point, we'll generally assume everyone has created a function with tests, and that it is now merged into
