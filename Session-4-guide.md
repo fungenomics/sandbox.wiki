@@ -3,10 +3,10 @@
 ## Agenda
 
 * 30 min: discussion, debugging, tour various build issues
-* 10 min: Intro to Dependencies, DESCRIPTION, NAMESPACE, and examples
+* 10 min: Intro to dependencies, DESCRIPTION, NAMESPACE, and examples
     * Local imports: https://github.com/fungenomics/cytobox/blob/master/R/summarise.R#L30
-    * Global imports: 
-* 5 min: Review the whole workflow, and merge to `master-private` to close issues
+    * Global imports: https://github.com/fungenomics/cytobox/blob/master/R/cytobox.R
+* 5 min: Review the whole workflow, and merge `develop-private` to `master-private` to close issues
 * 10 min: Demo of adding a dependency
 
 ## Task
@@ -25,7 +25,10 @@ the codebase (`master-private`), and the issue closed. If not, you can easily st
 3. Add your contribution for today's task, by creating a new function which uses a function from an
 external package available on CRAN. You will need to:
     * Add the package as a dependency in DESCRIPTION
-    * Import the function with and `@import` statement in your function
+    * Import the _desired function_ with an `@import` statement in _your function_
+    * Document the function
+    * Create some unit tests for the function
+    * Optional: this time, you may want to explore using the two functions `usethis::use_r("myfunction")` and `usethis::use_test("myfunction")` to create the file templates for you!
 4. When you've finished, commit & push your changes, and once Travis status checks pass, open a pull request from your issue branch onto the **`develop-private` branch**
 5. If anybody has made changes to the `develop-private` branch in between your commits to _your_ branch, don't forget to rebase regularly onto develop private:
     * Get the latest changes on the `develop-private` branch: `git checkout develop-private` then `git pull`
@@ -45,3 +48,4 @@ external package available on CRAN. You will need to:
 * Evolved version of the R packages book, with great examples and explanations: https://r-pkgs.org/
 
 </details>
+***
