@@ -13,6 +13,8 @@
 
 ## Task
 
+Requirements: it's not absolutely necessary, but the :package: [`usethis`](https://usethis.r-lib.org/) package is a great help for working w/ vignettes & package data.
+
 Following the same workflow as before:
 1. Create an issue describing your new feature
 2. Pull changes to the sandbox repo
