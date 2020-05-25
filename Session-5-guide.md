@@ -29,6 +29,8 @@ This time,
 * Add to the vignette, demo-ing one or both of the functions you created over the last few weeks, by editing `vignettes/sandbox-demo.Rmd`. (To make a new vignette, you would run `usethis::use_vignette("my-vignette")` - you can try this out)
 * "Create"* some data, add it to the package, and document it, using `usethis::use_raw_data("my-dataset")`  followed by `usethis::use_data("my-dataset")`, and then documenting it in the file in the `R` directory, called `data.R`
 
+That's it! 🎉 Congrats, now you know everything you need to be an R package developer! ✨
+
 \* Doesn't have to be fancy, you can make a vector, manipulate the `mtcars` or `iris` datasets, get some values from `rnorm()`, etc!
 
 ## Resources
