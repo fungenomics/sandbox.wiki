@@ -22,7 +22,7 @@ Following the same workflow as before:
 4. Make changes, add, commit
 5. Rebase onto `develop-private`
 6. Push changes
-7. Watch the Travis status check, and debug until it passes
+7. Watch the Travis status check, and debug until it passes (repeat steps 4, 6, 7 as needed until the commit gets a ✅)
 8. Open a pull request with `develop-private` (NOT `master-private`) as the base branch
 
 This time,
