@@ -9,6 +9,7 @@
 * 10 min: packaged data
     * Intro (why, examples, internal vs. external, documentation)
     * Demo of saving some new data with `usethis::use_data_raw()` and `usethis::use_data()`, following https://r-pkgs.org/data.html#data-data
+* Run through the whole branch/commit/PR workflow once again
 
 ## Task
 
