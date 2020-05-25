@@ -14,8 +14,8 @@
 ## Task
 
 Following the same workflow as before:
-1. Pull changes
-2. Create an issue describing your new feature
+1. Create an issue describing your new feature
+2. Pull changes to the sandbox repo
 3. Branch from `develop-private` & checkout to the issue branch
 4. Make changes, add, commit
 5. Rebase onto `develop-private`
@@ -28,3 +28,7 @@ This time,
 * "Create" some data, add it to the package, and document it, using `usethis::use_raw_data("my-dataset")` followed by `usethis::use_data("my-dataset")`, and then documenting it in a file in the `R` directory, called `my-dataset.R`, for example *
 
 \* Typically, in a package, it's cleaner if all the data documentation lives in a single file `R/data.R`, but we'll do it separately here to avoid conflicts on that file.
+
+## Resources
+
+This book is awesome: https://r-pkgs.org/
