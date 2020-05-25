@@ -26,10 +26,10 @@ Following the same workflow as before:
 8. Open a pull request with `develop-private` (NOT `master-private`) as the base branch
 
 This time,
-* Add a vignette, demo-ing one or both of the functions you created over the last few weeks, using `usethis::use_vignette("my-vignette")`
-* "Create" some data, add it to the package, and document it, using `usethis::use_raw_data("my-dataset")` followed by `usethis::use_data("my-dataset")`, and then documenting it in a file in the `R` directory, called `my-dataset.R`, for example *
+* Add to the vignette, demo-ing one or both of the functions you created over the last few weeks, by editing `vignettes/sandbox-demo.Rmd`. (To make a new vignette, you would run `usethis::use_vignette("my-vignette")` - you can try this out)
+* "Create"* some data, add it to the package, and document it, using `usethis::use_raw_data("my-dataset")`  followed by `usethis::use_data("my-dataset")`, and then documenting it in the file in the `R` directory, called `data.R`
 
-\* Typically, in a package, it's cleaner if all the data documentation lives in a single file `R/data.R`, but we'll do it separately here to avoid conflicts on that file.
+\* Doesn't have to be fancy, you can make a vector, manipulate the `mtcars` or `iris` datasets, get some values from `rnorm()`, etc!
 
 ## Resources
 
